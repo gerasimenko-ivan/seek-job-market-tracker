@@ -32,8 +32,10 @@ export function defineJobMarketTests(scenarios: JobMarketScenario[]): void {
                 }),
             );
 
-            const jobCountsBySalary =
-                await collectJobCountsBySalary({ page, searches });
+            const jobCountsBySalary = await collectJobCountsBySalary({
+                page,
+                searches,
+            });
 
             console.log(jobCountsBySalary);
 

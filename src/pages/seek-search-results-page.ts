@@ -22,8 +22,7 @@ export class SeekSearchResultsPage {
 
     readonly paginationOfResults: Locator;
     readonly resultPages: Locator;
-    readonly resultPage = (index: number) =>
-        this.resultPages.nth(index);
+    readonly resultPage = (index: number) => this.resultPages.nth(index);
 
     constructor(page: Page) {
         this.page = page;

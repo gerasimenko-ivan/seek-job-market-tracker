@@ -89,6 +89,10 @@ test('SEEK search and job classification: qa', async ({ page }) => {
         }
     }
 
-    jobPages.sort((a, b) => a.keywordRelevance.score - b.keywordRelevance.score);
-    jobPages.forEach((job) => { SeekJobPage.printJobPage(job); })
+    jobPages.sort(
+        (a, b) => a.keywordRelevance.score - b.keywordRelevance.score,
+    );
+    jobPages.forEach((job) => {
+        SeekJobPage.printJobPage(job);
+    });
 });

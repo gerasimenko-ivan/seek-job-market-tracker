@@ -1,4 +1,9 @@
-import { JOB_CATEGORY, JOB_HEALTH_SUBCATEGORY, JOB_TYPE, SearchParamsWithoutSalary } from '../src/types/seek-search';
+import {
+    JOB_CATEGORY,
+    JOB_HEALTH_SUBCATEGORY,
+    JOB_TYPE,
+    SearchParamsWithoutSalary,
+} from '../src/types/seek-search';
 import { defineJobMarketTests } from '../src/job-market-tests/define-job-market-tests';
 
 const commonSearchParams: Omit<

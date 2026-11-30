@@ -9,12 +9,17 @@ import {
     JOB_TYPE,
     SALARY_HOURLY,
     SALARY_PERIOD,
-    SearchParams
+    SearchParams,
 } from '../src/types/seek-search';
 import { type JobPage, SeekJobPage } from '../src/pages/seek-job-page';
-import { CLINICAL_RES_KEYWORD, CLINICAL_RES_KEYWORD_WEIGHTS } from '../src/data/keyword-clinical-research';
+import {
+    CLINICAL_RES_KEYWORD,
+    CLINICAL_RES_KEYWORD_WEIGHTS,
+} from '../src/data/keyword-clinical-research';
 
-test('SEEK search and job classification: clinical research', async ({ page }) => {
+test('SEEK search and job classification: clinical research', async ({
+    page,
+}) => {
     test.setTimeout(60000);
 
     const search: SearchParams = {
@@ -88,6 +93,10 @@ test('SEEK search and job classification: clinical research', async ({ page }) =
         }
     }
 
-    jobPages.sort((a, b) => a.keywordRelevance.score - b.keywordRelevance.score);
-    jobPages.forEach((job) => { SeekJobPage.printJobPage(job); })
+    jobPages.sort(
+        (a, b) => a.keywordRelevance.score - b.keywordRelevance.score,
+    );
+    jobPages.forEach((job) => {
+        SeekJobPage.printJobPage(job);
+    });
 });

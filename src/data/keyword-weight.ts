@@ -6,5 +6,5 @@ export const KEYWORD_WEIGHT = {
     MINOR_MATCH: 1,
     NEUTRAL: 0,
     MISMATCH: -5,
-    STRONG_MISMATCH: -11
+    STRONG_MISMATCH: -11,
 } as const;

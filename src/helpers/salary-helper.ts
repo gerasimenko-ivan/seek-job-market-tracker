@@ -1,5 +1,9 @@
 import type { SalaryParams } from '../types/seek-search.js';
-import { SALARY_ANNUALLY, SALARY_HOURLY, SALARY_PERIOD } from '../types/seek-search.js';
+import {
+    SALARY_ANNUALLY,
+    SALARY_HOURLY,
+    SALARY_PERIOD,
+} from '../types/seek-search.js';
 
 export function hourly(from: SALARY_HOURLY): SalaryParams {
     return {

@@ -3,7 +3,9 @@ interface ExtractJobKeywords<T extends string> {
     keywords: T[];
 }
 
-export function extractJobKeywords<T extends string>(param: ExtractJobKeywords<T>): T[] {
+export function extractJobKeywords<T extends string>(
+    param: ExtractJobKeywords<T>,
+): T[] {
     const { text, keywords } = param;
     const normalizedText = normalizeKeywordText(text);
 

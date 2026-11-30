@@ -11,7 +11,9 @@ interface GetKeywordRelevance<T extends string> {
     weights: Record<T, number>;
 }
 
-export function getKeywordRelevance<T extends string>(param: GetKeywordRelevance<T>): KeywordRelevance<T> { //keywords: QA_JOB_KEYWORD[]): KeywordRelevance {
+export function getKeywordRelevance<T extends string>(
+    param: GetKeywordRelevance<T>,
+): KeywordRelevance<T> {
     const { keywords, weights } = param;
 
     const scoredKeywords = keywords.map((keyword) => ({

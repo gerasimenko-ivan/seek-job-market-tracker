@@ -8,7 +8,7 @@ export const jobMarketSalaryColumns = [
     'annual_80K_plus',
     'annual_100K_plus',
     'annual_120K_plus',
-    'annual_150K_plus'
+    'annual_150K_plus',
 ] as const;
 
 export type JobMarketSalaryColumn = (typeof jobMarketSalaryColumns)[number];
@@ -19,5 +19,5 @@ export const jobMarketCsvHeaders = [
     'location',
     'type',
     'classification',
-    ...jobMarketSalaryColumns
+    ...jobMarketSalaryColumns,
 ];

@@ -28,7 +28,7 @@ interface KeywordProfile<T extends string> {
 
 interface SeekJobPageConfig<T extends string> {
     page: Page;
-    keywordProfile: KeywordProfile<T>,
+    keywordProfile: KeywordProfile<T>;
 }
 
 export class SeekJobPage<T extends string> {
@@ -46,7 +46,7 @@ export class SeekJobPage<T extends string> {
         const { page, keywordProfile } = param;
 
         this.page = page;
-        this.keywordProfile = keywordProfile
+        this.keywordProfile = keywordProfile;
 
         this.job = page.getByTestId('jobDetailsPage');
 

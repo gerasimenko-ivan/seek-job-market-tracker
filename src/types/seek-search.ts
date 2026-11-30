@@ -121,4 +121,3 @@ export enum WORK_ARRANGEMENT {
     HYBRID = 'Hybrid',
     REMOTE = 'Remote',
 }
-

@@ -13,7 +13,9 @@ interface ExpectSearchUrlParams {
     search: SearchParams;
 }
 
-export async function expectSearchUrl(params: ExpectSearchUrlParams): Promise<void> {
+export async function expectSearchUrl(
+    params: ExpectSearchUrlParams,
+): Promise<void> {
     const { page, search } = params;
     const { keywords, location, type, classification, salary } = search;
 

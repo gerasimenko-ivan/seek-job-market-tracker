@@ -5,6 +5,7 @@
 A TypeScript and Playwright project that collects job-market statistics from SEEK New Zealand and analyses individual job listings using configurable, weighted keyword profiles.
 
 The project supports two workflows:
+
 1. **Job-market statistics:** Collect search-result counts across salary ranges and other search criteria, exporting observations to CSV for historical analysis.
 2. **Job relevance analysis:** Extract individual job details, identify relevant keywords, calculate weighted relevance scores, and rank listings to help prioritise relevant opportunities.
 
@@ -16,10 +17,12 @@ The project currently includes keyword profiles for QA Automation and Clinical R
 
 Purpose: Track how many jobs match specific search criteria, including salary ranges.
 Files
+
 - tests/seek-search-qa-jobs.spec.ts
 - tests/seek-search-clinical-research-jobs.spec.ts
 
 Configurable parameters
+
 - Keywords
 - Location
 - Job type
@@ -32,10 +35,12 @@ Output: CSV files containing job-count observations for later comparison over ti
 
 Purpose: Collect individual job listings, identify matching keywords, calculate weighted relevance scores, and rank jobs.
 Files
+
 - tests/seek-search-qa-job-cards.spec.ts
 - tests/seek-search-clinical-research-job-cards.spec.ts
 
 Configurable parameters
+
 - Keywords
 - Location
 - Job type
@@ -108,6 +113,7 @@ date,keywords,location,type,classification,hourly_35_plus,hourly_40_plus,hourly_
 ```
 
 An example of job relevance console output:
+
 ```
 {
   Title: Senior Test Automation Engineer
@@ -128,18 +134,19 @@ An example of job relevance console output:
 The project is organised into two main directories:
 
 - **`src/`** — Shared implementation code.
-  - `data/` — Keyword profiles, weights, enums and configuration.
-  - `expects/` — Reusable assertion helpers.
-  - `helpers/` — Data extraction, conversion and processing.
-  - `job-market-tests/` — Factory for generating job-market tests across salary ranges.
-  - `pages/` — Page Object Models.
-  - `types/` — Shared data types.
-  - `utils/` — Reusable utilities, such as CSV and screenshot handling.
+    - `data/` — Keyword profiles, weights, enums and configuration.
+    - `expects/` — Reusable assertion helpers.
+    - `helpers/` — Data extraction, conversion and processing.
+    - `job-market-tests/` — Factory for generating job-market tests across salary ranges.
+    - `pages/` — Page Object Models.
+    - `types/` — Shared data types.
+    - `utils/` — Reusable utilities, such as CSV and screenshot handling.
 - **`tests/`** — Playwright tests for job-market statistics and job relevance analysis.
 
 ## Prerequisites
 
 Before running the project, make sure you have:
+
 - Node.js and npm: Install a Node.js version compatible with the project. npm is included with Node.js. You can check your installation with `node --version` and `npm --version`.
 - Git: Required if you want to clone the repository using Git. Alternatively, you can download the repository as a ZIP file.
 - Playwright Chromium browser: The project uses Playwright to automate a browser. You can install the required browser using the command: `npx playwright install chromium`

@@ -6,9 +6,7 @@ export interface AppendCsvRow {
     values: (string | number | undefined)[];
 }
 
-export function appendCsvRow(
-    param: AppendCsvRow,
-): void {
+export function appendCsvRow(param: AppendCsvRow): void {
     const csvValuesRow = param.values.join(',');
 
     if (!existsSync(param.filePath)) {
