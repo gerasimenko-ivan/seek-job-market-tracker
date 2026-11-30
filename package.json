@@ -4,7 +4,9 @@
     "description": "Collect data from seek co nz about number of jobs with certain params",
     "main": "index.js",
     "scripts": {
-        "typecheck": "tsc --noEmit"
+        "typecheck": "tsc --noEmit",
+        "format:check": "prettier --check .",
+        "format": "prettier --write ."
     },
     "repository": {
         "type": "git",
