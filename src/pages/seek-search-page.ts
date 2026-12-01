@@ -117,6 +117,10 @@ export class SeekSearchPage {
 
         await this.seekButton.click();
 
+        // SEEK search results need time to initialize
+        // before other filters can be reliably selected
+        await this.page.waitForTimeout(3000);
+
         await this.selectWorkType(type);
 
         if (classification) {
