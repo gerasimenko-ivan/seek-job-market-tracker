@@ -29,3 +29,11 @@ jobs:
 
             - name: Run SEEK smoke tests
               run: npx playwright test tests/seek-smoke-qa-jobs.spec.ts tests/seek-smoke-qa-job-card.spec.ts --project=chromium --workers=1
+
+            - name: Upload Playwright test results
+              if: always()
+              uses: actions/upload-artifact@v4
+              with:
+                  name: playwright-test-results
+                  path: test-results/
+                  retention-days: 7
