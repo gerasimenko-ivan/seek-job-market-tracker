@@ -1,4 +1,4 @@
-# SEEK Job Market Tracker
+# SEEK Platform Testing Demo
 
 > **Disclaimer:** This tool is for personal learning and research purposes only.
 > It respects SEEK's terms of use and does not collect or store personal
@@ -7,7 +7,7 @@
 
 ## Project overview
 
-A TypeScript and Playwright project that collects job-market statistics from SEEK New Zealand and analyses individual job listings using configurable, weighted keyword profiles.
+A TypeScript and Playwright project that demonstrates automation testing using the Page Object Model, data validation, CSV generation, and GitHub Actions. This demo runs against the SEEK New Zealand job portal.
 
 The project supports two workflows:
 
