@@ -1,5 +1,10 @@
 # SEEK Job Market Tracker
 
+> **Disclaimer:** This tool is for personal learning and research purposes only.
+> It respects SEEK's terms of use and does not collect or store personal
+> information or copyrighted content. It performs only minimal, non-invasive
+> smoke checks against publicly visible page structure.
+
 ## Project overview
 
 A TypeScript and Playwright project that collects job-market statistics from SEEK New Zealand and analyses individual job listings using configurable, weighted keyword profiles.
